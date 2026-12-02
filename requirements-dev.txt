@@ -1,4 +1,4 @@
 -r requirements.txt
 pytest==9.2.0
-zxing-cpp==3.2.0
+zxing-cpp==3.2.0.post1
 pillow==13.0.0
