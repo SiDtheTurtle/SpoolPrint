@@ -2,8 +2,8 @@
 # pinned version, and the build fails if the download doesn't match the hash.
 # To update: change both values, using the new package's SHA-256.
 FROM python:3.12-slim@sha256:191083cdf6c7bda8c76158983163ead5d5cf7b77cf3033e805bb0f5296f51b4b AS niimbluelib
-ARG NIIMBLUELIB_VERSION=0.49.1
-ARG NIIMBLUELIB_SHA256=612b2498a7d803a5b4ab5416207e047d9666322e462d4b31ccb315ac0b024b05
+ARG NIIMBLUELIB_VERSION=0.50.0
+ARG NIIMBLUELIB_SHA256=8b5c56a185d9ee2394bbeb4b8d72f1c30860a64458da9e6064b70f3977ab659a
 ADD --checksum=sha256:${NIIMBLUELIB_SHA256} \
     https://registry.npmjs.org/@mmote/niimbluelib/-/niimbluelib-${NIIMBLUELIB_VERSION}.tgz /niimbluelib.tgz
 RUN tar -xzf /niimbluelib.tgz -C / && mkdir /out \
